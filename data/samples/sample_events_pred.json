@@ -1,0 +1,35 @@
+{
+  "video_id": "match_001",
+  "fps": 60,
+  "duration_sec": 120.0,
+  "events": [
+    {
+      "type": "spike_planted",
+      "t_start": 31.8,
+      "t_end": 34.2,
+      "confidence": 0.91,
+      "meta": {
+        "source": "template"
+      }
+    },
+    {
+      "type": "multikill",
+      "t_start": 58.5,
+      "t_end": 62.4,
+      "confidence": 0.77,
+      "meta": {
+        "count": 2,
+        "label": "double"
+      }
+    },
+    {
+      "type": "spike_defused",
+      "t_start": 88.0,
+      "t_end": 89.5,
+      "confidence": 0.72,
+      "meta": {
+        "source": "template"
+      }
+    }
+  ]
+}

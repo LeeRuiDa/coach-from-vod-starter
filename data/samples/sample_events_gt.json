@@ -1,0 +1,24 @@
+{
+  "video_id": "match_001",
+  "fps": 60,
+  "duration_sec": 120.0,
+  "events": [
+    {
+      "type": "spike_planted",
+      "t_start": 32.2,
+      "t_end": 34.0,
+      "confidence": 1.0,
+      "meta": {}
+    },
+    {
+      "type": "multikill",
+      "t_start": 58.1,
+      "t_end": 61.9,
+      "confidence": 1.0,
+      "meta": {
+        "count": 3,
+        "label": "triple"
+      }
+    }
+  ]
+}

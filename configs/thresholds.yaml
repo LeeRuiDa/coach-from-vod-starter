@@ -1,0 +1,33 @@
+# Thresholds/tuning knobs for the baseline detectors.
+
+audio_peaks:
+  window_ms: 100
+  hop_ms: 50
+  k_std: 2.5
+  cooldown_sec: 1.0
+  min_peak_sec: 0.0  # ignore peaks before this time
+
+banner_template_match:
+  # Template matching for SPIKE PLANTED / SPIKE DEFUSED on center banner crop.
+  threshold_planted: 0.65
+  threshold_defused: 0.65
+  # When confirming a detection, we create a small interval around the frame:
+  interval_halfwidth_sec: 1.0
+
+killfeed_change:
+  # Frame-to-frame diff on killfeed crop (grayscale).
+  k_std: 3.0
+  cooldown_sec: 0.35
+  smooth_window: 3  # moving average window over diff metric
+
+multikill:
+  window_sec: 8.0
+  tail_pad_sec: 1.0
+
+stitching:
+  merge_gap_sec: 0.75
+  min_duration_sec: 0.15
+
+metrics:
+  # Interval matching for eval: IoU threshold for a match
+  iou_threshold: 0.3

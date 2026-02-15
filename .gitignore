@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Project outputs & temp
+outputs/
+tmp/
+data/raw_vods/
+data/annotations/
+!data/samples/
+!data/samples/*.json
+
+# Templates captured from personal footage (small) are OK to commit,
+# but by default we keep assets/templates/* tracked.

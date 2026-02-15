@@ -1,0 +1,35 @@
+# Default pipeline configuration.
+# Override values with --config path/to/custom.yaml or edit thresholds.yaml / hud_profiles.yaml.
+
+project:
+  seed: 1337
+  log_level: INFO
+
+io:
+  # If not provided via CLI, defaults to outputs/run_YYYYMMDD_HHMMSS
+  out_dir: outputs/run_default
+  keep_temps: false
+
+ffmpeg:
+  audio_sr: 16000
+  audio_channels: 1
+  frames_fps: 10  # used for killfeed change detection
+  # If your machine struggles, drop to 5.
+
+pipeline:
+  # Banner detection scans sampled frames near audio peaks by default.
+  # If no audio peaks are found (e.g., muted), a fallback scan runs every N seconds.
+  banner_scan_fallback_every_sec: 5.0
+
+clip_export:
+  pre_padding_sec: 8.0
+  post_padding_sec: 4.0
+  prefer_stream_copy: true  # first try -c copy, fallback to re-encode if needed
+
+paths:
+  hud_profiles: configs/hud_profiles.yaml
+  thresholds: configs/thresholds.yaml
+  templates_dir: assets/templates
+
+vision:
+  use_ocr_if_available: false  # requires extras: pip install -e ".[ocr]"
